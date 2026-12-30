@@ -1,0 +1,7 @@
+# The verification manifest records the exact bytes, including line endings.
+* -text
+*.pdf binary
+*.woff2 binary
+paper/*.html linguist-generated=true
+build/katex/** linguist-vendored=true
+build/marked/** linguist-vendored=true
