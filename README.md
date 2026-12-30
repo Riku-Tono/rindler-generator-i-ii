@@ -16,6 +16,8 @@ Can a single transformation double a displacement on one part of a horizon and h
 
 **Zenodo** · I & II [10.5281/zenodo.25808049](https://doi.org/10.5281/zenodo.25808049) · III [10.5281/zenodo.25808047](https://doi.org/10.5281/zenodo.25808047)
 
+**Licenses** · Papers and original figures [CC BY 4.0](LICENSES/CC-BY-4.0.txt) · Original code [MIT](LICENSES/MIT.txt) · [File coverage and third-party notices](LICENSE.md)
+
 For offline reading, extract the ZIP and open [Generator I](paper/Generator-I.html) or [Generator II](paper/Generator-II.html) in a browser. Keep the four HTML files together to switch papers and languages.
 
 ## From a common boost to local dilations

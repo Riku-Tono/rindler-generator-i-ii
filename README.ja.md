@@ -16,6 +16,8 @@
 
 **Zenodo** · I・II [10.5281/zenodo.25808049](https://doi.org/10.5281/zenodo.25808049) · III [10.5281/zenodo.25808047](https://doi.org/10.5281/zenodo.25808047)
 
+**ライセンス** · 論文・原稿・著者作成の図 [CC BY 4.0](LICENSES/CC-BY-4.0.txt) · 著者作成のコード [MIT](LICENSES/MIT.txt) · [適用範囲と第三者の権利表示](LICENSE.md)
+
 オフラインで読むには、ZIP を展開し、[Generator I](paper/Generator-I-ja.html) または [Generator II](paper/Generator-II-ja.html) をブラウザーで開く。HTML 4 ファイルを同じフォルダーに置くと、論文と言語を切り替えられる。
 
 ## 共通ブーストから局所ダイレーションへ
