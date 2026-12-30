@@ -1,15 +1,18 @@
 # Generator I・II　リンドラー地平面上のブーストと局所ダイレーション
 
-**Riku Tono** · プレプリント · v1.0.0
+**Riku Tono** · プレプリント · v1.0.1
 
-[English](README.md) · [再現用 ZIP](https://github.com/Riku-Tono/rindler-generator-i-ii/releases/download/v1.0.0/rindler-generator-i-ii-v1.0.0.zip) · [再現手順](REPRODUCE.md)
+[English](README.md) · [再現用 ZIP](https://github.com/Riku-Tono/rindler-generator-i-ii/releases/download/v1.0.1/rindler-generator-i-ii-v1.0.1.zip) · [再現手順](REPRODUCE.md) · [III の概要](https://github.com/Riku-Tono/rindler-generator-iii/blob/main/README.ja.md)
 
 地平面上の二つの領域で、一方の変位を 2 倍にし、もう一方を半分にする。これを一度の変換で実現できるだろうか。Generator I では共通ブーストで可能な操作を調べ、Generator II では自由スカラー場で領域ごとに倍率を変える変換を構成する。
 
+## Generator 三部作
+
 | 論文 | 日本語 | English |
 | --- | --- | --- |
-| **I**　リンドラー地平面上の共通ブーストとヌル並進 | [PDF · 8頁](paper/Generator-I-ja.pdf) · [原稿](src/Generator-I-ja.md) | [PDF · 8 pages](paper/Generator-I.pdf) · [Source](src/Generator-I.md) |
-| **II**　自由スカラー場の局所ダイレーション | [PDF · 7頁](paper/Generator-II-ja.pdf) · [原稿](src/Generator-II-ja.md) | [PDF · 7 pages](paper/Generator-II.pdf) · [Source](src/Generator-II.md) |
+| **Generator I**　リンドラー地平面上の共通ブーストとヌル並進 | [PDF · 8頁](paper/Generator-I-ja.pdf) · [原稿](src/Generator-I-ja.md) | [PDF · 8 pages](paper/Generator-I.pdf) · [Source](src/Generator-I.md) |
+| **Generator II**　自由スカラー場の局所ダイレーション | [PDF · 7頁](paper/Generator-II-ja.pdf) · [原稿](src/Generator-II-ja.md) | [PDF · 7 pages](paper/Generator-II.pdf) · [Source](src/Generator-II.md) |
+| **Generator III**　中点条件からの幾何学的モジュラー作用の復元 | [PDF · 16頁](https://github.com/Riku-Tono/rindler-generator-iii/blob/main/paper/Generator-III-ja.pdf) · [原稿](https://github.com/Riku-Tono/rindler-generator-iii/blob/main/Generator-III-ja.md) | [PDF · 10 pages](https://github.com/Riku-Tono/rindler-generator-iii/blob/main/paper/Generator-III.pdf) · [Source](https://github.com/Riku-Tono/rindler-generator-iii/blob/main/Generator-III.tex) |
 
 オフラインで読むには、ZIP を展開し、[Generator I](paper/Generator-I-ja.html) または [Generator II](paper/Generator-II-ja.html) をブラウザーで開く。HTML 4 ファイルを同じフォルダーに置くと、論文と言語を切り替えられる。
 
@@ -31,7 +34,7 @@ $$
 
 ![高さ1の二つの山が、左では高さ2、右では高さ0.5に変わる。](src/local-dilation-example.svg)
 
-この構成を一般の相互作用系に拡張できるかは未解決である。続編の [Generator III](https://github.com/Riku-Tono/rindler-generator-iii) は、Generator I で仮定した幾何学的モジュラー作用に立ち戻り、それと同値な中点条件を示す。
+この構成を一般の相互作用系に拡張できるかは未解決である。続編の [Generator III](https://github.com/Riku-Tono/rindler-generator-iii/blob/main/README.ja.md) は、Generator I で仮定した幾何学的モジュラー作用に立ち戻り、それと同値な中点条件を示す。
 
 ## 両論文の再現
 

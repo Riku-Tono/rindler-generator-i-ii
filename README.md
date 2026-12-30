@@ -1,15 +1,18 @@
 # Generator I & II · Boosts and local dilations on a Rindler horizon
 
-**Riku Tono** · Preprints · v1.0.0
+**Riku Tono** · Preprints · v1.0.1
 
-[日本語](README.ja.md) · [Reproduction ZIP](https://github.com/Riku-Tono/rindler-generator-i-ii/releases/download/v1.0.0/rindler-generator-i-ii-v1.0.0.zip) · [Build instructions](REPRODUCE.md)
+[日本語](README.ja.md) · [Reproduction ZIP](https://github.com/Riku-Tono/rindler-generator-i-ii/releases/download/v1.0.1/rindler-generator-i-ii-v1.0.1.zip) · [Build instructions](REPRODUCE.md) · [Overview of III](https://github.com/Riku-Tono/rindler-generator-iii)
 
 Can a single transformation double a displacement on one part of a horizon and halve it on another? Generator I explains what a common boost can do. Generator II constructs a transformation that gives the two regions different scale factors in the free scalar field.
 
+## The Generator trilogy
+
 | Paper | English | 日本語 |
 | --- | --- | --- |
-| **I** · The common boost and null translations on a Rindler horizon | [PDF · 8 pages](paper/Generator-I.pdf) · [Source](src/Generator-I.md) | [PDF · 8頁](paper/Generator-I-ja.pdf) · [原稿](src/Generator-I-ja.md) |
-| **II** · Local dilations of the free scalar field | [PDF · 7 pages](paper/Generator-II.pdf) · [Source](src/Generator-II.md) | [PDF · 7頁](paper/Generator-II-ja.pdf) · [原稿](src/Generator-II-ja.md) |
+| **Generator I** · The common boost and null translations on a Rindler horizon | [PDF · 8 pages](paper/Generator-I.pdf) · [Source](src/Generator-I.md) | [PDF · 8頁](paper/Generator-I-ja.pdf) · [原稿](src/Generator-I-ja.md) |
+| **Generator II** · Local dilations of the free scalar field | [PDF · 7 pages](paper/Generator-II.pdf) · [Source](src/Generator-II.md) | [PDF · 7頁](paper/Generator-II-ja.pdf) · [原稿](src/Generator-II-ja.md) |
+| **Generator III** · Geometric Modular Action on Cut Families from a Single Dilation Factor | [PDF · 10 pages](https://github.com/Riku-Tono/rindler-generator-iii/blob/main/paper/Generator-III.pdf) · [Source](https://github.com/Riku-Tono/rindler-generator-iii/blob/main/Generator-III.tex) | [PDF · 16頁](https://github.com/Riku-Tono/rindler-generator-iii/blob/main/paper/Generator-III-ja.pdf) · [原稿](https://github.com/Riku-Tono/rindler-generator-iii/blob/main/Generator-III-ja.md) |
 
 For offline reading, extract the ZIP and open [Generator I](paper/Generator-I.html) or [Generator II](paper/Generator-II.html) in a browser. Keep the four HTML files together to switch papers and languages.
 

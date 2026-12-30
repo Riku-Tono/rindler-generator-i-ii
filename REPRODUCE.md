@@ -1,15 +1,15 @@
 # Reproducing Generator I & II / 再現手順
 
-**Riku Tono** · v1.0.0
+**Riku Tono** · v1.0.1
 
 ## 1. Get the preprints / 配布版を確認する
 
-Download the [paired ZIP](https://github.com/Riku-Tono/rindler-generator-i-ii/releases/download/v1.0.0/rindler-generator-i-ii-v1.0.0.zip) and [SHA-256 file](https://github.com/Riku-Tono/rindler-generator-i-ii/releases/download/v1.0.0/rindler-generator-i-ii-v1.0.0.zip.sha256). Compare the digest before extracting. The two papers share a renderer. Each has English and Japanese Markdown in `src/` and corresponding PDF and standalone HTML in `paper/`. The Japanese editions have the suffix `-ja`.
+Download the [paired ZIP](https://github.com/Riku-Tono/rindler-generator-i-ii/releases/download/v1.0.1/rindler-generator-i-ii-v1.0.1.zip) and [SHA-256 file](https://github.com/Riku-Tono/rindler-generator-i-ii/releases/download/v1.0.1/rindler-generator-i-ii-v1.0.1.zip.sha256). Compare the digest before extracting. The two papers share a renderer. Each has English and Japanese Markdown in `src/` and corresponding PDF and standalone HTML in `paper/`. The Japanese editions have the suffix `-ja`.
 
 再現用 ZIP と検証用の SHA-256 ファイルをダウンロードし、展開前にハッシュ値を照合する。発行版を読むだけなら、展開後に `paper/` の PDF または HTML を開く。各 HTML は数式と図を内蔵している。論文と言語を切り替えるには 4 本を同じフォルダーに置く。
 
 ```powershell
-Get-FileHash -Algorithm SHA256 -LiteralPath .\rindler-generator-i-ii-v1.0.0.zip
+Get-FileHash -Algorithm SHA256 -LiteralPath .\rindler-generator-i-ii-v1.0.1.zip
 ```
 
 In the extracted directory containing `verify.py`, run the following command with Python 3.10 or later. No extra Python packages are needed for this first check.
