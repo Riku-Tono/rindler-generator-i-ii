@@ -1,8 +1,8 @@
 # Generator I・II　リンドラー地平面上のブーストと局所ダイレーション
 
-**Riku Tono** · プレプリント · v1.0.1
+**Riku Tono** · プレプリント · v1.0.2
 
-[English](README.md) · [再現用 ZIP](https://github.com/Riku-Tono/rindler-generator-i-ii/releases/download/v1.0.1/rindler-generator-i-ii-v1.0.1.zip) · [再現手順](REPRODUCE.md) · [III の概要](https://github.com/Riku-Tono/rindler-generator-iii/blob/main/README.ja.md)
+[English](README.md) · [再現用 ZIP](https://github.com/Riku-Tono/rindler-generator-i-ii/releases/download/v1.0.2/rindler-generator-i-ii-v1.0.2.zip) · [再現手順](REPRODUCE.md) · [III の概要](https://github.com/Riku-Tono/rindler-generator-iii/blob/main/README.ja.md)
 
 地平面上の二つの領域で、一方の変位を 2 倍にし、もう一方を半分にする。これを一度の変換で実現できるだろうか。Generator I では共通ブーストで可能な操作を調べ、Generator II では自由スカラー場で領域ごとに倍率を変える変換を構成する。
 
@@ -14,7 +14,7 @@
 | **Generator II**　自由スカラー場の局所ダイレーション | [PDF · 7頁](paper/Generator-II-ja.pdf) · [原稿](src/Generator-II-ja.md) | [PDF · 7 pages](paper/Generator-II.pdf) · [Source](src/Generator-II.md) |
 | **Generator III**　中点条件からの幾何学的モジュラー作用の復元 | [PDF · 16頁](https://github.com/Riku-Tono/rindler-generator-iii/blob/main/paper/Generator-III-ja.pdf) · [原稿](https://github.com/Riku-Tono/rindler-generator-iii/blob/main/Generator-III-ja.md) | [PDF · 10 pages](https://github.com/Riku-Tono/rindler-generator-iii/blob/main/paper/Generator-III.pdf) · [Source](https://github.com/Riku-Tono/rindler-generator-iii/blob/main/Generator-III.tex) |
 
-**Zenodo** · I・II [10.5281/zenodo.25808049](https://doi.org/10.5281/zenodo.25808049) · III [10.5281/zenodo.25808047](https://doi.org/10.5281/zenodo.25808047)
+**Zenodo（全バージョン）** · I・II [10.5281/zenodo.25808048](https://doi.org/10.5281/zenodo.25808048) · III [10.5281/zenodo.25808046](https://doi.org/10.5281/zenodo.25808046)
 
 **ライセンス** · 論文・原稿・著者作成の図 [CC BY 4.0](LICENSES/CC-BY-4.0.txt) · 著者作成のコード [MIT](LICENSES/MIT.txt) · [適用範囲と第三者の権利表示](LICENSE.md)
 

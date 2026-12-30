@@ -1,8 +1,8 @@
 # Generator I & II · Boosts and local dilations on a Rindler horizon
 
-**Riku Tono** · Preprints · v1.0.1
+**Riku Tono** · Preprints · v1.0.2
 
-[日本語](README.ja.md) · [Reproduction ZIP](https://github.com/Riku-Tono/rindler-generator-i-ii/releases/download/v1.0.1/rindler-generator-i-ii-v1.0.1.zip) · [Build instructions](REPRODUCE.md) · [Overview of III](https://github.com/Riku-Tono/rindler-generator-iii)
+[日本語](README.ja.md) · [Reproduction ZIP](https://github.com/Riku-Tono/rindler-generator-i-ii/releases/download/v1.0.2/rindler-generator-i-ii-v1.0.2.zip) · [Build instructions](REPRODUCE.md) · [Overview of III](https://github.com/Riku-Tono/rindler-generator-iii)
 
 Can a single transformation double a displacement on one part of a horizon and halve it on another? Generator I explains what a common boost can do. Generator II constructs a transformation that gives the two regions different scale factors in the free scalar field.
 
@@ -14,7 +14,7 @@ Can a single transformation double a displacement on one part of a horizon and h
 | **Generator II** · Local dilations of the free scalar field | [PDF · 7 pages](paper/Generator-II.pdf) · [Source](src/Generator-II.md) | [PDF · 7頁](paper/Generator-II-ja.pdf) · [原稿](src/Generator-II-ja.md) |
 | **Generator III** · Geometric Modular Action on Cut Families from a Single Dilation Factor | [PDF · 10 pages](https://github.com/Riku-Tono/rindler-generator-iii/blob/main/paper/Generator-III.pdf) · [Source](https://github.com/Riku-Tono/rindler-generator-iii/blob/main/Generator-III.tex) | [PDF · 16頁](https://github.com/Riku-Tono/rindler-generator-iii/blob/main/paper/Generator-III-ja.pdf) · [原稿](https://github.com/Riku-Tono/rindler-generator-iii/blob/main/Generator-III-ja.md) |
 
-**Zenodo** · I & II [10.5281/zenodo.25808049](https://doi.org/10.5281/zenodo.25808049) · III [10.5281/zenodo.25808047](https://doi.org/10.5281/zenodo.25808047)
+**Zenodo (all versions)** · I & II [10.5281/zenodo.25808048](https://doi.org/10.5281/zenodo.25808048) · III [10.5281/zenodo.25808046](https://doi.org/10.5281/zenodo.25808046)
 
 **Licenses** · Papers and original figures [CC BY 4.0](LICENSES/CC-BY-4.0.txt) · Original code [MIT](LICENSES/MIT.txt) · [File coverage and third-party notices](LICENSE.md)
 

@@ -7,7 +7,7 @@
   ],
   "upload_type": "publication",
   "publication_type": "preprint",
-  "description": "<p>Generator I derives strong commutativity and additivity of null translations under geometric modular action for a family of cuts on a Rindler horizon. Generator II constructs local dilations for the free real scalar field. The dilation factor can vary across the horizon, so that one displacement doubles while another is halved. The archive contains both preprints in English and Japanese, the source files, a figure, offline HTML editions, and scripts to rebuild and check the papers.</p><p>Companion preprint · <a href=\"https://github.com/Riku-Tono/rindler-generator-iii\">Generator III</a></p><p>Riku Tono licenses the English and Japanese papers, manuscript sources and original figures under CC BY 4.0. The original build, rendering and verification code is licensed under MIT. Third-party software and fonts retain their own licenses. <a href=\"https://github.com/Riku-Tono/rindler-generator-i-ii/blob/main/LICENSE.md\">License details</a></p>",
+  "description": "<p>Generator I derives strong commutativity and additivity of null translations under geometric modular action for a family of cuts on a Rindler horizon. Generator II constructs local dilations for the free real scalar field. The dilation factor can vary across the horizon, so that one displacement doubles while another is halved. The archive contains both preprints in English and Japanese, the source files, a figure, offline HTML editions, and scripts to rebuild and check the papers.</p><p>Companion preprint · <a href=\"https://github.com/Riku-Tono/rindler-generator-iii\">Generator III</a></p><p>Riku Tono licenses the English and Japanese papers, manuscript sources and original figures under CC BY 4.0. The original build, rendering and verification code is licensed under MIT. Third-party software and fonts retain their own licenses. The ZIP includes LICENSE.md and the full texts of both licenses in LICENSES/. <a href=\"https://github.com/Riku-Tono/rindler-generator-i-ii/blob/v1.0.2/LICENSE.md\">License details</a></p>",
   "keywords": [
     "Rindler horizon",
     "modular theory",
@@ -17,5 +17,5 @@
   ],
   "access_right": "open",
   "license": "cc-by-4.0",
-  "version": "v1.0.1"
+  "version": "v1.0.2"
 }

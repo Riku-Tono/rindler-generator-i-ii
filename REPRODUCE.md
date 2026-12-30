@@ -1,15 +1,15 @@
 # Reproducing Generator I & II / 再現手順
 
-**Riku Tono** · v1.0.1
+**Riku Tono** · v1.0.2
 
 ## 1. Get the preprints / 配布版を確認する
 
-Download the [paired ZIP](https://github.com/Riku-Tono/rindler-generator-i-ii/releases/download/v1.0.1/rindler-generator-i-ii-v1.0.1.zip) and [SHA-256 file](https://github.com/Riku-Tono/rindler-generator-i-ii/releases/download/v1.0.1/rindler-generator-i-ii-v1.0.1.zip.sha256). Compare the digest before extracting. The two papers share a renderer. Each has English and Japanese Markdown in `src/` and corresponding PDF and standalone HTML in `paper/`. The Japanese editions have the suffix `-ja`.
+Download the [paired ZIP](https://github.com/Riku-Tono/rindler-generator-i-ii/releases/download/v1.0.2/rindler-generator-i-ii-v1.0.2.zip) and [SHA-256 file](https://github.com/Riku-Tono/rindler-generator-i-ii/releases/download/v1.0.2/rindler-generator-i-ii-v1.0.2.zip.sha256). Compare the digest before extracting. The two papers share a renderer. Each has English and Japanese Markdown in `src/` and corresponding PDF and standalone HTML in `paper/`. The Japanese editions have the suffix `-ja`.
 
 再現用 ZIP と検証用の SHA-256 ファイルをダウンロードし、展開前にハッシュ値を照合する。発行版を読むだけなら、展開後に `paper/` の PDF または HTML を開く。各 HTML は数式と図を内蔵している。論文と言語を切り替えるには 4 本を同じフォルダーに置く。
 
 ```powershell
-Get-FileHash -Algorithm SHA256 -LiteralPath .\rindler-generator-i-ii-v1.0.1.zip
+Get-FileHash -Algorithm SHA256 -LiteralPath .\rindler-generator-i-ii-v1.0.2.zip
 ```
 
 In the extracted directory containing `verify.py`, run the following command with Python 3.10 or later. No extra Python packages are needed for this first check.
@@ -54,3 +54,9 @@ Use `python3` or `py -3` where appropriate. Set `NODE` and `CHROME` to executabl
 `python verify.py --compare` compares HTML bytes, the visible bylines, PDF authors, bookmark counts and the rendered pages at 144 dpi. Each edition of Generator I has 8 pages and each edition of Generator II has 7. PDF creation times can vary. Fonts and renderer versions can change page layout. The reference build used Windows, Python 3.13, Node.js 24.24.0, Chrome 159 and PyMuPDF 2.2. The layout prefers Cambria, Arial, Noto Sans JP and Yu Mincho.
 
 比較では HTML のバイト列、PDF の表題下と文書情報の著者名、しおり数、各ページの 144 dpi での表示を確認する。Generator I は日英各 8 頁、Generator II は日英各 7 頁。PDF の作成時刻は再生成ごとに変わる。フォントやブラウザーの版が異なる環境では同じ原稿でも組版結果に差が生じうる。
+
+## 4. Licenses / ライセンス
+
+[LICENSE.md](LICENSE.md) lists the terms for each type of file. The ZIP includes the full texts of [CC BY 4.0](LICENSES/CC-BY-4.0.txt) for the papers and [MIT](LICENSES/MIT.txt) for the original code. Running `python verify.py` also checks the integrity of these three files.
+
+ZIP には、論文に適用する CC BY 4.0 と著者作成のコードに適用する MIT の全文、および適用範囲を示す `LICENSE.md` を同梱しています。`python verify.py` でこの 3 ファイルも検証できます。
