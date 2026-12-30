@@ -14,6 +14,8 @@
 | **Generator II**　自由スカラー場の局所ダイレーション | [PDF · 7頁](paper/Generator-II-ja.pdf) · [原稿](src/Generator-II-ja.md) | [PDF · 7 pages](paper/Generator-II.pdf) · [Source](src/Generator-II.md) |
 | **Generator III**　中点条件からの幾何学的モジュラー作用の復元 | [PDF · 16頁](https://github.com/Riku-Tono/rindler-generator-iii/blob/main/paper/Generator-III-ja.pdf) · [原稿](https://github.com/Riku-Tono/rindler-generator-iii/blob/main/Generator-III-ja.md) | [PDF · 10 pages](https://github.com/Riku-Tono/rindler-generator-iii/blob/main/paper/Generator-III.pdf) · [Source](https://github.com/Riku-Tono/rindler-generator-iii/blob/main/Generator-III.tex) |
 
+**Zenodo** · I・II [10.5281/zenodo.25808049](https://doi.org/10.5281/zenodo.25808049) · III [10.5281/zenodo.25808047](https://doi.org/10.5281/zenodo.25808047)
+
 オフラインで読むには、ZIP を展開し、[Generator I](paper/Generator-I-ja.html) または [Generator II](paper/Generator-II-ja.html) をブラウザーで開く。HTML 4 ファイルを同じフォルダーに置くと、論文と言語を切り替えられる。
 
 ## 共通ブーストから局所ダイレーションへ
